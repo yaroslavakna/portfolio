@@ -17,6 +17,10 @@ document.addEventListener("DOMContentLoaded", () => {
             // Update active button
             filterButtons.forEach(item => {
                 item.classList.remove("active");
+
+               // Render project galleries
+                renderDesignProjects();
+                renderVideoProjects();
             });
 
             button.classList.add("active");
