@@ -11,7 +11,10 @@
     --surface-hover: #222222;
     --text: #f2f0eb;
     --muted: #92918d;
-    --accent: #d7ff64;
+   
+    --accent: #FF5321;
+    --accent-secondary: #6CABC8;
+   
     --border: rgba(255, 255, 255, 0.12);
 
     --font-main: 'DM Sans', sans-serif;
